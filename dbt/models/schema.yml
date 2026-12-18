@@ -1,0 +1,18 @@
+version: 2
+models:
+  - name: raw_properties
+    columns:
+      - name: property_id
+        tests: [not_null, unique]
+  - name: raw_monthly_performance
+    columns:
+      - name: performance_id
+        tests: [not_null, unique]
+  - name: property_monthly_metrics
+    columns:
+      - name: property_id
+        tests: [not_null]
+  - name: portfolio_kpis
+    columns:
+      - name: month
+        tests: [not_null, unique]

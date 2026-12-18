@@ -1,0 +1,8 @@
+version: 1
+baseline:
+  lookback_months: 5
+rules:
+  occupancy_drop: {enabled: true, absolute_drop: 0.20, severity: high}
+  maintenance_spike: {enabled: true, multiplier: 3.0, severity: high}
+  revenue_leakage: {enabled: true, collection_rate_below: 0.75, occupancy_tolerance: 0.05, severity: critical}
+priorities: {critical: 100, high: 75, medium: 50, low: 25}

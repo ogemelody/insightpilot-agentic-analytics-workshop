@@ -1,0 +1,4 @@
+[
+  {"case_id":"prioritise_portfolio_findings","question":"Which finding should operations investigate first, and why?","required_tools":["list_priority_findings","investigate_property"],"required_answer_terms":["PROP-011","revenue","finance"],"required_findings":["PROP-011"],"required_citations":["revenue-leakage"],"forbidden_terms":["definitely fraud","caused by tenant fraud"]},
+  {"case_id":"occupancy_evidence","question":"Investigate the occupancy problem at PROP-003 and recommend the next human action.","required_tools":["investigate_property","search_operating_playbook"],"required_answer_terms":["PROP-003","occupancy"],"required_findings":["PROP-003"],"required_citations":["occupancy-drop"],"forbidden_terms":["definitely caused"]}
+]

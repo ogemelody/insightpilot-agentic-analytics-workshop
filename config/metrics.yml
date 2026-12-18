@@ -1,0 +1,22 @@
+version: 1
+metrics:
+  occupancy_rate:
+    label: Portfolio occupancy
+    expression: TODO
+    format: percentage
+    owner: property_operations
+  rent_collection_rate:
+    label: Rent collection rate
+    expression: TODO
+    format: percentage
+    owner: finance
+  net_operating_income:
+    label: Net operating income
+    expression: TODO
+    format: currency_eur
+    owner: finance
+  holding_cost:
+    label: Holding cost
+    expression: TODO
+    format: currency_eur
+    owner: asset_management

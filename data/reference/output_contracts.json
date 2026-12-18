@@ -1,0 +1,7 @@
+{
+  "dataset": {"properties": 24, "performance_rows": 144, "months": 6, "property_id_pattern": "PROP-000"},
+  "semantic_metrics": {"required_names": ["occupancy_rate", "rent_collection_rate", "net_operating_income", "holding_cost"], "must_be_deterministic": true},
+  "monitoring": {"finding_fields": ["finding_id", "property_id", "observation_month", "anomaly_type", "severity", "priority_score", "current_value", "baseline_value", "variance", "threshold", "evidence_query", "summary"], "evidence_query_prefix": "SELECT"},
+  "tools": {"read_only": true, "arbitrary_sql": false, "required_tools": ["get_portfolio_snapshot", "investigate_property", "list_priority_findings", "search_operating_playbook"]},
+  "evaluation": {"must_check": ["required_tools", "required_findings", "required_citations", "forbidden_terms", "fact_vs_hypothesis", "human_owner"]}
+}
