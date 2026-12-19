@@ -15,7 +15,7 @@ The only required external model access is optional and should be used with synt
 
 ## Traditional baseline setup
 
-Run these commands from the repository root. dbt is installed as a required project dependency, and the dashboard is local and read-only:
+Run these commands from the repository root. dbt `>=1.9,<1.12` is installed as a required project dependency, and the dashboard is local and read-only:
 
 ```bash
 python3 -m venv .venv

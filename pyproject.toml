@@ -12,8 +12,8 @@ dependencies = [
   "duckdb>=1.1,<2",
   "Faker>=33.0,<40",
   "PyYAML>=6.0,<7",
-  "dbt-core>=1.9,<2",
-  "dbt-duckdb>=1.9,<2",
+  "dbt-core>=1.9,<1.12",
+  "dbt-duckdb>=1.9,<1.12",
 ]
 
 [project.optional-dependencies]

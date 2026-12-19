@@ -28,7 +28,7 @@ source .venv/bin/activate
 python -m pip install -e '.[dev,ui]'
 ```
 
-The normal setup installs dbt because `dbt-core` and `dbt-duckdb` are required project dependencies. Verify that the virtual environment is active and that dbt is available from it:
+The normal setup installs dbt because `dbt-core>=1.9,<1.12` and `dbt-duckdb>=1.9,<1.12` are required project dependencies. The upper bound keeps the workshop on the dbt release line that does not pull the dbt 1.12 experimental parser package. Verify that the virtual environment is active and that dbt is available from it:
 
 ```bash
 which python
