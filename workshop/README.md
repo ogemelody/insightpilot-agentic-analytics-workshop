@@ -12,3 +12,22 @@
 Start with `python -m insightpilot.data.generator`. Use `workshop/starter/analysis_tasks.py` as the small coding surface and `data/reference/output_contracts.json` as the interface contract. Do not copy a completed agent from another repository; the workshop is about making and defending the design choices.
 
 The only required external model access is optional and should be used with synthetic data only. Exercises 1–3 and 6 can be completed without an API key.
+
+## Traditional baseline setup
+
+Run these commands from the repository root. dbt is installed as a required project dependency, and the dashboard is local and read-only:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -e '.[dev,ui]'
+which python
+which dbt
+dbt --version
+make generate
+make dbt-build
+make dbt-test
+make dashboard
+```
+
+Use DBeaver to open `data/generated/insightpilot.duckdb` and compare the governed views with the dashboard before beginning the agentic exercises.
