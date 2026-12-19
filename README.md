@@ -1,4 +1,4 @@
-# InsightPilot Agentic Analytics — Student Workshop
+# InsightPilot Agentic Analytics — Workshop
 
 This repository starts with a working traditional analytics baseline. Participants will later extend it with monitoring, read-only tools, tool calling, agent evaluation, and human feedback. The completed instructor agent, Langflow workflow, RAG implementation, and instructor-only solution are intentionally not included.
 
