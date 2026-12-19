@@ -2,21 +2,21 @@ version: 1
 metrics:
   occupancy_rate:
     label: Portfolio occupancy
-    expression: TODO
+    expression: AVG(occupancy_rate)
     format: percentage
     owner: property_operations
   rent_collection_rate:
     label: Rent collection rate
-    expression: TODO
+    expression: SUM(rent_collected) / NULLIF(SUM(rent_target), 0)
     format: percentage
     owner: finance
   net_operating_income:
     label: Net operating income
-    expression: TODO
+    expression: SUM(rent_collected - total_operating_cost)
     format: currency_eur
     owner: finance
   holding_cost:
     label: Holding cost
-    expression: TODO
+    expression: SUM(holding_cost)
     format: currency_eur
     owner: asset_management

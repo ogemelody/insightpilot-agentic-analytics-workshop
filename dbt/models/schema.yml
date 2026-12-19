@@ -10,9 +10,13 @@ models:
         tests: [not_null, unique]
   - name: property_monthly_metrics
     columns:
+      - name: performance_id
+        tests: [not_null, unique]
       - name: property_id
         tests: [not_null]
   - name: portfolio_kpis
     columns:
       - name: month
         tests: [not_null, unique]
+      - name: active_properties
+        tests: [not_null]

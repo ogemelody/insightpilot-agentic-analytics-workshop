@@ -1,0 +1,7 @@
+insightpilot_student:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "{{ env_var('INSIGHTPILOT_DBT_DATABASE', 'data/generated/insightpilot.duckdb') }}"
+      threads: 1

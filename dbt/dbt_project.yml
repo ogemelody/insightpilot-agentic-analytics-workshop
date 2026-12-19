@@ -13,3 +13,20 @@ models:
 seeds:
   insightpilot_student:
     +quote_columns: false
+    properties:
+      +column_types:
+        property_id: varchar
+        bedrooms: integer
+        acquisition_cost: double
+        monthly_rent_target: double
+        monthly_holding_cost: double
+    monthly_performance:
+      +column_types:
+        performance_id: varchar
+        property_id: varchar
+        occupancy_rate: double
+        rent_target: double
+        rent_collected: double
+        maintenance_cost: double
+        management_cost: double
+        taxes_insurance: double
